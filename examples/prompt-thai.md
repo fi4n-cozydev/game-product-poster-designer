@@ -18,7 +18,7 @@
 @game-product-poster-designer
 Recreate this attached poster:
 - Remove all text, logos, and bottom HUD elements cleanly
-- Upgrade the character to authentic photorealistic 3D human skin fidelity (natural pores, subsurface scattering, realistic moisture sheen, and organic textures) while keeping the exact outfit, hair, companion pet, pose, and 100% weapon details
+- Upgrade the character to authentic photorealistic 3D human skin fidelity (natural pores, subsurface scattering, realistic moisture sheen, and organic textures) while keeping the exact outfit, hair, companion pet, pose, and 100% weapon details, black-auro-FX behind character
 - Render the background with real camera lens depth of field (bokeh)
 - Aspect ratio 2:3
 ```
